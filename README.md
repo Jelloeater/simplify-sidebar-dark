@@ -6,6 +6,7 @@ A userscript that paints the Simplify autofill sidebar dark. The panel lives ins
 
 1. Install a userscript manager ([Violentmonkey](https://violentmonkey.github.io/) or Tampermonkey).
 2. Install from Greasy Fork: https://greasyfork.org/en/scripts/611309-simplify-sidebar-dark-mode
+3. Or install the raw script directly from this repo.
 3. Open a page where the Simplify sidebar appears.
 
 ## How it works
@@ -22,6 +23,11 @@ Edit `simplify-sidebar-dark.user.js`, bump `@version`, then update the Greasy Fo
 
 - No `@grant`, no network calls, no storage. The script only appends `<style>` elements.
 - If Simplify ships native dark mode, uninstall.
+
+## Links
+
+- Repo: https://github.com/Jelloeater/simplify-sidebar-dark
+- Greasy Fork: https://greasyfork.org/en/scripts/611309-simplify-sidebar-dark-mode
 
 ## License
 
